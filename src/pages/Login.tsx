@@ -30,7 +30,6 @@ export default function Login() {
     <div className="login-page">
       <div className="card login-card">
         <h2>LOGIN</h2>
-        <p className="helper">Login falso (200 OK + token-fake)</p>
         <form onSubmit={onSubmit}>
           <div className="form-row">
             <label>Email</label>
